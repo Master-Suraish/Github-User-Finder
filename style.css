@@ -55,6 +55,7 @@ main {
     width: 9rem;
     border-radius: 1rem;
     font-size: 20px;
+    cursor:pointer;
     /* border-bottom: 5px solid rgba(0, 0, 0, 0.501); */
     /* border-right: 5px solid rgba(0, 0, 0, 0.501); */
   }
